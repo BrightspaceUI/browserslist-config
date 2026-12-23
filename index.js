@@ -1,10 +1,10 @@
 module.exports = [
 	'last 2 versions',
-	'Chrome >= 81',
-	'Edge >= 81',
-	'Firefox >= 74',
-	'Safari >= 14',
-	'ios_saf >= 14',
+	'Chrome >= 93',
+	'Edge >= 93',
+	'Firefox >= 91',
+	'Safari >= 15',
+	'ios_saf >= 15',
 	'not ie 11',
 	'not dead'
 ];
